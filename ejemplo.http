@@ -1,0 +1,14 @@
+### Anotar un préstamo
+POST http://127.0.0.1:3000/prestamos
+Content-Type: application/json
+
+{"objeto":"Adaptador USB-C","persona":"Fer"}
+
+### Ver pendientes
+GET http://127.0.0.1:3000/prestamos
+
+### Registrar la devolución del préstamo 1
+PATCH http://127.0.0.1:3000/prestamos/1/devolver
+
+### Ver el historial
+GET http://127.0.0.1:3000/prestamos?historial=1
